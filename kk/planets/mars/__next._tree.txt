@@ -1,0 +1,6 @@
+:HL["/COSMOS/_next/static/chunks/34b1la5wlrwj4.css","style"]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"slug","t":"d","k":"mars","s":[]},"h":96,"c":"$Q4"}]]
+2:[["children",{"s":"planets","h":96,"c":"$Q3"}]]
+1:[["children",{"s":{"n":"locale","t":"d","k":"kk","s":["api"]},"h":112,"c":"$Q2"}]]
+0:{"b":"cM0mXe7y_F3jWO4eTyZR0","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
